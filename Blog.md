@@ -1,0 +1,1 @@
+On the blog page, you can see all the news of the café, and be up to date with everything that happens to us. You can also see some pictures related to the paragraphs found there.
