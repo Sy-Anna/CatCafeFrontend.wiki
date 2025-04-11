@@ -1,7 +1,7 @@
 As you begin to visit our page, you discover the home page, presents page cards that can navigate you to our main pages. Also you can navigate trough the pages listed below on the navigation bar which is positioned on the top of the screen:
 
 * Home page
-*Blog
+* Blog
 * Gallery
 * Booking table
 * Webshop
