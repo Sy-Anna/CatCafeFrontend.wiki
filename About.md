@@ -1,0 +1,1 @@
+The about page provides you information of the locations where the staff works at, and some channels where you can reach out to us.
