@@ -1,0 +1,1 @@
+On the Connection page, you can see the main team behind our brand, and get a closer look of the staff.
